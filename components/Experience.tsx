@@ -8,7 +8,7 @@ const experiences = [
   {
     title: 'Software Engineer',
     company: 'mimAR NSTP NUST Islamabad',
-    period: 'June 2025 – March 2026',
+    period: 'June 2025 – July 2026',
     description: [
       'Designed and developed scalable software solutions across mobile, web, and cloud platforms',
       'Engineered real-time systems using Firebase and RESTful APIs, improving data synchronization by 35%',

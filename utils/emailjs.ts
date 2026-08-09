@@ -1,6 +1,6 @@
 import emailjs from '@emailjs/browser'
 
-export interface EmailData {
+export interface EmailData extends Record<string, unknown> {
   from_name: string
   from_email: string
   message: string
@@ -15,6 +15,7 @@ export const sendEmail = async (data: EmailData) => {
       data,
       process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
     )
+
     return { success: true, result }
   } catch (error) {
     return { success: false, error }
